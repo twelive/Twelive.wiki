@@ -5,7 +5,7 @@
 
 <h2><summary>🙏🏻Convention</summary></h2>
 <ul>
-<li><a href="https://github.com/twelive/final-project/wiki/Commit-Convention%F0%9F%94%B5</a>Commit Convention🔵</li>
+<li><a href="https://github.com/twelive/final-project/wiki/Commit-Convention%F0%9F%94%B5>Commit Convention🔵</a></li>
 <li><a href="https://github.com/twelive/final-project/wiki/Coding-Convention">Coding Convention⚡</a></li>
 <li><a href="https://github.com/twelive/final-project/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술 스택🔍</a></li>
 </ul>
