@@ -4,10 +4,12 @@
 3. 꼭 꼭 꼭 지켜 주세요 !
 
 🔵기본 규칙🔵
-파일당 하나의 컴포넌트 파일만 포함한다.
-하지만, 다수의 Stateless, or Pure, Components 들은 파일에 존재해도 된다. eslint: react/no-multi-comp.
-항상 TSX 구문을 사용한다.
-만약 TSX를 이용해 앱을 개발 중이라면 React.createElement 구문을 사용하지 않는다.
+<br>
+1. 파일당 하나의 컴포넌트 파일만 포함한다.
+- 하지만, 다수의 Stateless, or Pure, Components 들은 파일에 존재해도 된다. eslint: react/no-multi-comp.
+2. 항상 TSX 구문을 사용한다.
+- 만약 TSX를 이용해 앱을 개발 중이라면 React.createElement 구문을 사용하지 않는다.
+
 
 🔵네이밍🔵
 
