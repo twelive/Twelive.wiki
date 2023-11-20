@@ -1,9 +1,9 @@
-✳️규칙✳️
+🔵규칙🔵
 1. 규칙은 꼭 지켜야 합니다 !
 2. 애매하고 헷갈리면 확인하고, 그럼에도 헷갈린다면 도움을 요청하세요 !
 3. 꼭 꼭 꼭 지켜 주세요 !
 
-✳️네이밍✳️
+🔵네이밍🔵
 
 * 컴포넌트, context의 경우 PascalCase로 작성합니다. (기본)<br>
 
@@ -30,7 +30,7 @@
   ex) `HomePage`
 <br>
   
-✳️함수✳️
+🔵함수🔵
 
 * map, filter, 이벤트위임, ...(spread syntax)의 경우에만 **화살표 함수**로 작성 <br>
   위에 예시를 제외한 나머지는** 일반 함수**로만 작성 <br>
@@ -61,11 +61,11 @@ return 'hello'
 };
 ```
 
-✳️export / import✳️
+🔵export / import🔵
 * 컴포넌트 내보내기는 `export` 키워드를 함수 앞에 작성 <br>
   ex) `export default function Greeting` <br>
 
-✳️etc✳️
+🔵etc🔵
 * 늘여 쓰기를 권장합니다. <br>
   ex) `btn` 보다는 `button` , `e` 보다는 `event` <br>
 * 변수는 `const` 로 통일합니다. 하지만 필요한 경우 `let` 을 사용합니다. (var 금지) <br>
