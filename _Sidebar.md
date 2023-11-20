@@ -1,6 +1,6 @@
 <h1>Twellve</h1>
 
-<h1>🚗프로젝트 소개 🚗</h1>
+<h1>🦁 프로젝트 소개 🦁</h1>
 
 
 <h2><summary>🙏🏻Convention</summary></h2>
