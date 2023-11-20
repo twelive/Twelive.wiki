@@ -74,7 +74,7 @@ return 'hello'
 ```
 
 🔵export / import🔵
-* 컴포넌트 내보내기는 `export` 키워드를 함수 앞에 작성 <br>
+* 컴포넌트 내보내기는 `export` 키워드를 코드 맨 아래에 작성 <br>
   ex) `export default function Greeting` <br>
 
 🔵etc🔵
