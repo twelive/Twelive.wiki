@@ -23,6 +23,7 @@
 <li> Remove : 파일을 삭제하는 작업만 수행한 경우/li>
 <li> Sync : 팀원들과 동기화 </li>
 <li> Deploy : 배포</li>
+<li> Bug : 버그 발생시 </li>
 </ul>
 
 <h3>🔷 필수가 아닌 Optional 🔷</h3>
