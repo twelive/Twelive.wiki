@@ -11,7 +11,7 @@
 <ul>
 <li><a href="https://github.com/twelive/final-project/wiki/Commit-Convention">Commit Convention⚡</a></li>
 <li><a href="https://github.com/twelive/final-project/wiki/Coding-Convention">Coding Convention⚡</a></li>
-<li><a href="https://github.com/FRONTENDSCHOOL6/react-project-10/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%E2%9A%A1">기술 스택🔍</a></li>
+<li><a href="https://github.com/twelive/final-project/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술 스택🔍</a></li>
 </ul>
 </div>
 </details>
