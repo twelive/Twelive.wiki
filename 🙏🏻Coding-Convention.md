@@ -71,6 +71,7 @@ return 'hello'
 * 변수는 `const` 로 통일합니다. 하지만 필요한 경우 `let` 을 사용합니다. (var 금지) <br>
   ex) `const a = 1 ` <br>
 * 설명이 필요한 기능들에 대해서는 주석을 작성 합니다.
+* Styled Component 는 tsx 파일 내에서 작성합니다.
 
 
 
