@@ -16,7 +16,7 @@
 * 컴포넌트, context의 경우 PascalCase로 작성합니다. (기본)<br>
 
 * 속성 이름은 항상 camelCase로 한다.<br>
-  ex) `<Hoo UserName='soi'>`
+  ex) `<Hoo userName='soi'>`
 
 * 폴더명은 **소문자**로 구성합니다.<br>
   ex) `style` , `pages`
