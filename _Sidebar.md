@@ -24,7 +24,9 @@
 <ul>
 <li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-23%EC%9D%BC(%EB%AA%A9)-%E2%80%90-04%EC%9D%BC%EC%B0%A8">2023년 11월 23일(목) - 04일차</a></li>
 <li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-24%EC%9D%BC(%EA%B8%88)-%E2%80%90-05%EC%9D%BC%EC%B0%A8">2023년 11월 24일(금) - 05일차</a></li>
-<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-25%EC%9D%BC,-26%EC%9D%BC(%ED%86%A0,%EC%9D%BC)-%E2%80%90-06,-07%EC%9D%BC%EC%B0%A8">2023년 11월 25일, 26일(토,일) - 06,7일차</a></li>
+<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-25%EC%9D%BC,-26%EC%9D%BC(%ED%86%A0,%EC%9D%BC)-%E2%80%90-06,-07%EC%9D%BC%EC%B0%A8">2023년 11월 25일, 26일(토,일) - 06,07일차</a></li>
+</ul>
+
 
 <h2><summary>3단계 회고</summary></h2>
 <ul>
