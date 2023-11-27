@@ -28,7 +28,7 @@
 
 <h2><summary>3단계 회고</summary></h2>
 <ul>
-<li>2023년 11월 27일(월) - 08일차</li>
+<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-27%EC%9D%BC(%EC%9B%94)-%E2%80%90-08%EC%9D%BC%EC%B0%A8">2023년 11월 27일(월) - 08일차</a></li>
 <li>2023년 11월 28일(화) - 09일차</li>
 <li>2023년 11월 29일(수) - 10일차</li>
 <li>2023년 11월 30일(목) - 11일차</li>
