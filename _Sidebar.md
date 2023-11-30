@@ -1,6 +1,7 @@
 <h1>Twellve</h1>
 
 <h1>🦁 프로젝트 소개 🦁</h1>
+<a href="https://github.com/twelive/final-project/wiki">🦁 멋쟁이사자처럼 FESP 1기 | 12조 🦁</a>
 
 
 <h2><summary>🙏🏻Convention</summary></h2>
