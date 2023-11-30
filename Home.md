@@ -3,7 +3,9 @@
 
 
 ## Twellve 프로젝트 🍇🍇
-만든 프로젝트 영상으로만들어서 올리면 될듯합니당
+|Desktop|Mobile|
+|:------:|:-----:|
+|||
 
 ## 👩‍👩‍👧‍👧팀원 소개
 | [신명화](https://github.com/MyoungHwaShin)   | [서진만](https://github.com/seojinman)   | [정소이](https://github.com/uniS2)   | [전선용](https://github.com/sy0725)   |   
