@@ -33,7 +33,7 @@
 <li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-27%EC%9D%BC(%EC%9B%94)-%E2%80%90-06%EC%9D%BC%EC%B0%A8">2023년 11월 27일(월) - 06일차</a></li>
 <li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-28%EC%9D%BC(%ED%99%94)-%E2%80%90-07%EC%9D%BC%EC%B0%A8">2023년 11월 28일(화) - 07일차</a></li>
 <li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-29%EC%9D%BC(%EC%88%98)-%E2%80%90-08%EC%9D%BC%EC%B0%A8">2023년 11월 29일(수) - 08일차</a></li>
-<li>2023년 11월 30일(목) - 09일차</li>
+<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-30%EC%9D%BC(%EB%AA%A9)-%E2%80%90-09%EC%9D%BC%EC%B0%A8">2023년 11월 30일(목) - 09일차</a></li>
 </ul>
 
 
